@@ -3,9 +3,9 @@
     "family-site-blocker@parental-controls.local": {
       "updates": [
         {
-          "version": "1.22.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.22.0.xpi",
-          "update_hash": "sha256:9b26d6dc148930d0564126db79af851bc842f164e25eb8a6cd2082a92da8ae79",
+          "version": "1.34.0",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.34.0.xpi",
+          "update_hash": "sha256:f1218ea6d716cfb4af8740551940d6a756097eeec3be3bb7e0ed960a32d8414c",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"
@@ -13,9 +13,9 @@
           }
         },
         {
-          "version": "1.23.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.23.0.xpi",
-          "update_hash": "sha256:7bb389e89da38359fee6b216312920be34934898c07c05e39976ab68d7d7b26c",
+          "version": "1.35.0",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.35.0.xpi",
+          "update_hash": "sha256:99ce8b30935589c9b586802ec5cb8016bce9023a6e39ead14854eaad371c8888",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"
@@ -23,9 +23,9 @@
           }
         },
         {
-          "version": "1.29.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.29.0.xpi",
-          "update_hash": "sha256:3c16f135f07e80c9a2b797d1f2dbb427f8f448dce70ba8b7a3223bf187ad4a4d",
+          "version": "1.36.0",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.36.0.xpi",
+          "update_hash": "sha256:55161cc15e359bfb969bb79a6a7057cf0e13287cc376e449a295103fa3ab4dff",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"
@@ -33,19 +33,9 @@
           }
         },
         {
-          "version": "1.31.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.31.0.xpi",
-          "update_hash": "sha256:2f17ec6c2849b3d1ed5eba5c569f8aa85a324819334b0968303f2f02435383e4",
-          "applications": {
-            "gecko": {
-              "strict_min_version": "140.0"
-            }
-          }
-        },
-        {
-          "version": "1.32.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.32.0.xpi",
-          "update_hash": "sha256:33266c4752d0c50ca285ffd0b43b79c28eaebccb9e0479f6a8f738821102ace1",
+          "version": "1.37.0",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.37.0.xpi",
+          "update_hash": "sha256:ecadd8708d882a41abef5ae7c6bbe36365697e6321f55311f5d24fef834567b9",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"

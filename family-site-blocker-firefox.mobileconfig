@@ -1107,7 +1107,7 @@
 											<key>lock</key>
 											<dict>
 												<key>version</key>
-												<string>1.39.0</string>
+												<string>1.40.0</string>
 												<key>entries</key>
 												<integer>1000</integer>
 												<key>digest</key>
@@ -1134,7 +1134,7 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>Keeps the Childproof add-on installed and switched on in Firefox, for every account on this Mac. Firefox installs the newest signed version from https://adviseworn.github.io/family-site-blocker-updates/childproof.xpi, keeps it up to date, and nobody can turn it off or remove it there. While Childproof isn’t running, as in Troubleshoot Mode, Firefox opens no website. Firefox also gets its own copy of the add-on’s built-in list of sites (whole adult domains such as .porn and .xxx, and the sites people visit most). Private windows, Troubleshoot Mode from Firefox’s menus, about:config, Refresh Firefox, the developer tools and Firefox’s own VPN, which could get round it, are turned off, and Firefox empties its page cache each time it quits; sign-ins and history stay. Settings that other programs, such as another blocker, give Firefox for their own add-ons stay in force. This is the copy from version 1.39.0 of Childproof, with 1,000 entries in Firefox’s own list; the add-on’s settings page says whether that list or the lock’s other settings have changed since. Only an administrator can remove this profile.</string>
+	<string>Keeps the Childproof add-on installed and switched on in Firefox, for every account on this Mac. Firefox installs the newest signed version from https://adviseworn.github.io/family-site-blocker-updates/childproof.xpi, keeps it up to date, and nobody can turn it off or remove it there. While Childproof isn’t running, as in Troubleshoot Mode, Firefox opens no website. Firefox also gets its own copy of the add-on’s built-in list of sites (whole adult domains such as .porn and .xxx, and the sites people visit most). Private windows, Troubleshoot Mode from Firefox’s menus, about:config, Refresh Firefox, the developer tools and Firefox’s own VPN, which could get round it, are turned off, and Firefox empties its page cache each time it quits; sign-ins and history stay. Settings that other programs, such as another blocker, give Firefox for their own add-ons stay in force. This is the copy from version 1.40.0 of Childproof, with 1,000 entries in Firefox’s own list; the add-on’s settings page says whether that list or the lock’s other settings have changed since. Only an administrator can remove this profile.</string>
 	<key>PayloadDisplayName</key>
 	<string>Childproof for Firefox</string>
 	<key>PayloadIdentifier</key>

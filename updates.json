@@ -3,18 +3,8 @@
     "family-site-blocker@parental-controls.local": {
       "updates": [
         {
-          "version": "1.34.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.34.0.xpi",
-          "update_hash": "sha256:f1218ea6d716cfb4af8740551940d6a756097eeec3be3bb7e0ed960a32d8414c",
-          "applications": {
-            "gecko": {
-              "strict_min_version": "140.0"
-            }
-          }
-        },
-        {
           "version": "1.35.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.35.0.xpi",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/childproof-1.35.0.xpi",
           "update_hash": "sha256:99ce8b30935589c9b586802ec5cb8016bce9023a6e39ead14854eaad371c8888",
           "applications": {
             "gecko": {
@@ -24,7 +14,7 @@
         },
         {
           "version": "1.36.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.36.0.xpi",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/childproof-1.36.0.xpi",
           "update_hash": "sha256:55161cc15e359bfb969bb79a6a7057cf0e13287cc376e449a295103fa3ab4dff",
           "applications": {
             "gecko": {
@@ -34,8 +24,28 @@
         },
         {
           "version": "1.37.0",
-          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker-1.37.0.xpi",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/childproof-1.37.0.xpi",
           "update_hash": "sha256:ecadd8708d882a41abef5ae7c6bbe36365697e6321f55311f5d24fef834567b9",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        },
+        {
+          "version": "1.38.0",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/childproof-1.38.0.xpi",
+          "update_hash": "sha256:198762362a3aba5781d22890a54a94248af1018f0e57ec71bab2682b145eacf8",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        },
+        {
+          "version": "1.39.0",
+          "update_link": "https://adviseworn.github.io/family-site-blocker-updates/childproof-1.39.0.xpi",
+          "update_hash": "sha256:dcd85ef992c2c674487dcd98a4d25e00a0866558c1344fef8566e9e3a44f2af2",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"

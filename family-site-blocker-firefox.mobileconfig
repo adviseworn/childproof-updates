@@ -20,7 +20,7 @@
 								<dict>
 									<key>Install</key>
 									<array>
-										<string>https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker.xpi</string>
+										<string>https://adviseworn.github.io/family-site-blocker-updates/childproof.xpi</string>
 									</array>
 									<key>Locked</key>
 									<array>
@@ -36,6 +36,8 @@
 								<key>BlockAboutConfig</key>
 								<true/>
 								<key>DisableProfileRefresh</key>
+								<true/>
+								<key>DisableDeveloperTools</key>
 								<true/>
 								<key>Preferences</key>
 								<dict>
@@ -53,6 +55,42 @@
 										<key>Status</key>
 										<string>locked</string>
 									</dict>
+									<key>network.proxy.allow_hijacking_localhost</key>
+									<dict>
+										<key>Value</key>
+										<true/>
+										<key>Status</key>
+										<string>locked</string>
+									</dict>
+									<key>network.trr.excluded-domains</key>
+									<dict>
+										<key>Value</key>
+										<string>adviseworn.github.io,addons.mozilla.org</string>
+										<key>Status</key>
+										<string>default</string>
+									</dict>
+								</dict>
+								<key>Proxy</key>
+								<dict>
+									<key>Mode</key>
+									<string>manual</string>
+									<key>HTTPProxy</key>
+									<string>childproof-is-not-running.invalid:9</string>
+									<key>UseHTTPProxyForAllProtocols</key>
+									<true/>
+									<key>Passthrough</key>
+									<string>adviseworn.github.io, addons.mozilla.org</string>
+									<key>Locked</key>
+									<true/>
+								</dict>
+								<key>IPProtectionAvailable</key>
+								<false/>
+								<key>SanitizeOnShutdown</key>
+								<dict>
+									<key>Cache</key>
+									<true/>
+									<key>Locked</key>
+									<true/>
 								</dict>
 								<key>WebsiteFilter</key>
 								<dict>
@@ -85,6 +123,7 @@
 										<string>*://*.onlyfans.com/*</string>
 										<string>*://*.naughtyamerica.com/*</string>
 										<string>*://*.swappz.com/*</string>
+										<string>*://*.venice.ai/*</string>
 										<string>*://*.muah.ai/*</string>
 										<string>*://*.romantic.ai/*</string>
 										<string>*://*.pephop.ai/*</string>
@@ -1057,7 +1096,6 @@
 										<string>*://*.18yed.net/*</string>
 										<string>*://*.1pondo.com/*</string>
 										<string>*://*.3gpking.name/*</string>
-										<string>*://*.3rab-naar.com/*</string>
 									</array>
 								</dict>
 								<key>3rdparty</key>
@@ -1069,11 +1107,11 @@
 											<key>lock</key>
 											<dict>
 												<key>version</key>
-												<string>1.37.0</string>
+												<string>1.39.0</string>
 												<key>entries</key>
 												<integer>1000</integer>
 												<key>digest</key>
-												<string>cb99ede1d311</string>
+												<string>ea7a191b0cd2</string>
 											</dict>
 										</dict>
 									</dict>
@@ -1096,7 +1134,7 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>Keeps the Childproof add-on installed and switched on in Firefox, for every account on this Mac. Firefox installs the newest signed version from https://adviseworn.github.io/family-site-blocker-updates/family-site-blocker.xpi, keeps it up to date, and nobody can turn it off or remove it there. Firefox also gets its own copy of the add-on’s built-in list of sites (whole adult domains such as .porn and .xxx, and the sites people visit most), which keeps blocking them when add-ons don’t run, as in Troubleshoot Mode. Private windows, Troubleshoot Mode from Firefox’s menus, about:config, Refresh Firefox and the developer tools, which could get round it, are turned off. Settings that other programs, such as another blocker, give Firefox for their own add-ons stay in force. This is the copy from version 1.37.0 of Childproof, with 1,000 entries in Firefox’s own list; the add-on’s settings page says whether that list or the lock’s other settings have changed since. Only an administrator can remove this profile.</string>
+	<string>Keeps the Childproof add-on installed and switched on in Firefox, for every account on this Mac. Firefox installs the newest signed version from https://adviseworn.github.io/family-site-blocker-updates/childproof.xpi, keeps it up to date, and nobody can turn it off or remove it there. While Childproof isn’t running, as in Troubleshoot Mode, Firefox opens no website. Firefox also gets its own copy of the add-on’s built-in list of sites (whole adult domains such as .porn and .xxx, and the sites people visit most). Private windows, Troubleshoot Mode from Firefox’s menus, about:config, Refresh Firefox, the developer tools and Firefox’s own VPN, which could get round it, are turned off, and Firefox empties its page cache each time it quits; sign-ins and history stay. Settings that other programs, such as another blocker, give Firefox for their own add-ons stay in force. This is the copy from version 1.39.0 of Childproof, with 1,000 entries in Firefox’s own list; the add-on’s settings page says whether that list or the lock’s other settings have changed since. Only an administrator can remove this profile.</string>
 	<key>PayloadDisplayName</key>
 	<string>Childproof for Firefox</string>
 	<key>PayloadIdentifier</key>
